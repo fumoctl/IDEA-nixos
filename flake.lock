@@ -25,11 +25,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796494405,
-        "narHash": "sha256-mGfNdYI3swL/VAuzcWrEV6cBKAodif2OaeukfebcUUk=",
+        "lastModified": 1797106319,
+        "narHash": "sha256-k8MWEaYapfWVsaE3l3U6y45TarlokSCCYUPbvapJvls=",
         "owner": "nix-community",
         "repo": "nix-jetbrains-plugins",
-        "rev": "53a5d42c32ea6a39eb437b59cfe841bc92c867ec",
+        "rev": "34bdb591e2dc7794224f7964c048beb31981de97",
         "type": "github"
       },
       "original": {
