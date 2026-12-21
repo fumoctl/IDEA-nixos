@@ -25,11 +25,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797106319,
-        "narHash": "sha256-k8MWEaYapfWVsaE3l3U6y45TarlokSCCYUPbvapJvls=",
+        "lastModified": 1797692131,
+        "narHash": "sha256-JEUBqpvqCIpNTroYmCeQAN5Xgi8dRi4DkkTx6P0TBQ4=",
         "owner": "nix-community",
         "repo": "nix-jetbrains-plugins",
-        "rev": "34bdb591e2dc7794224f7964c048beb31981de97",
+        "rev": "c3fe42b7cb37fd48e9287d6e488531433982a9d6",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
